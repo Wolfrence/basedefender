@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "target": "es6"
+  },
+  "exclude": ["p5", "play", "./lib/p5"],
+  "include": ["*.js", "./lib/*.d.ts"]
+}
