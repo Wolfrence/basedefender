@@ -4,7 +4,7 @@ BASE DEFENDER — Assignment 3 for 1701ICT Creative Coding
 Game created by Cliff Lee (s5423961)
 Inspired by Missile Command and FTL
 
-Last edited: June 2nd, 2026
+Last edited: June 3, 2026
 
 Important Note: Web APIs were used in 5 sections to improve gameplay visuals and consistency:
 1. Web Video API in createVideo('videos/stars.mp4')
