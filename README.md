@@ -20,7 +20,7 @@ Defend the base using a manually aimed laser cannon and a special laser barrage 
 
 ![Base Health & Shields](docs/health-shields.webp)
 
-The base starts off with three shield layers that regenerate over time after taking damage. Warnings on the screen will appear when the base takes real damage. Hull damage is permanent and cannot be recovered over time.
+The base starts off with three shield layers that regenerate over time after taking damage. Warnings on the screen will appear when the base takes hull damage. Hull damage is permanent and cannot be repaired.
 
 ## Progressive Difficulty
 
