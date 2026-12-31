@@ -24,13 +24,13 @@ The base starts off with three shield layers that regenerate over time after tak
 
 ## Progressive Difficulty
 
-![Progressive Difficulty](progressive-difficulty.webp)
+![Progressive Difficulty](docs/progressive-difficulty.webp)
 
 The game features four difficulty tiers, with probabilistic asteroid spawning. Asteroids vary in type, size, speed, and spawn locations, increasing gameplay complexity and replayability.
 
 ## High Score & Ranking System
 
-![High Score & Ranking System](highscore-rank.webp)
+![High Score & Ranking System](docs/highscore-rank.webp)
 
 Player high scores, survival times, and gameplay dates are saved using browser local storage. Players receive an in-game rank based on their final score.
 
