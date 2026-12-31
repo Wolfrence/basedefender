@@ -1,7 +1,7 @@
 /*
 
 BASE DEFENDER
-Created by Cliff Lee, Inspired by Missile Command and FTL.
+Created by Cliff Lee, inspired by Missile Command and FTL.
 
 Originally developed for 1701ICT Creative Coding at Griffith University, 2026.
 A browser-based asteroid defence game built withJavaScript, p5.js and p5.play.
